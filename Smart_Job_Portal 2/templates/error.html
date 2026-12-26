@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block body %}<div class="narrow card"><p class="eyebrow">ERROR {{code}}</p><h1>{{'Access denied' if code==403 else 'Page not found' if code==404 else 'Something needs attention'}}</h1><p>{{message}}</p><a class="btn primary" href="{{url_for('home')}}">Back home</a></div>{% endblock %}

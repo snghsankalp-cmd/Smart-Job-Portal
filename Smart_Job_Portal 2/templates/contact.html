@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block body %}<div class="narrow card"><h1>Contact</h1>{% if support %}<p>For account or portal support, email <a href="mailto:{{support}}">{{support}}</a>.</p>{% else %}<p>Support email is not configured. Contact the project administrator through your existing communication channel.</p>{% endif %}</div>{% endblock %}
